@@ -1,0 +1,6 @@
+{
+  "name": "Voice Story AI",
+  "description": "An AI-powered voice storytelling assistant that generates engaging stories, reads them with emotional voices, transcribes speech-to-text, and persists story archives.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

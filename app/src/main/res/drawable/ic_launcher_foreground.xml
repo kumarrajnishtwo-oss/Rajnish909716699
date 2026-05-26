@@ -1,0 +1,59 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer starry cosmic ambient glow -->
+    <path
+        android:fillColor="#4D00F0FF"
+        android:pathData="M54,12 L56,18 L62,20 L56,22 L54,28 L52,22 L46,20 L52,18 Z" />
+    <path
+        android:fillColor="#4DFF2A85"
+        android:pathData="M24,74 L25.5,78 L30,79.5 L25.5,81 L24,85 L22.5,81 L18,79.5 L22.5,78 Z" />
+
+    <!-- Core AI Storytelling Mic Badge -->
+    <!-- Base stand -->
+    <path
+        android:strokeColor="#00F0FF"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M38,72 L70,72 M54,62 L54,72" />
+    
+    <!-- Outer Mic cradle -->
+    <path
+        android:strokeColor="#FF2A85"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M34,42 C34,56 74,56 74,42" />
+        
+    <!-- Main Mic Capsule -->
+    <path
+        android:fillColor="#FFFFB800"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.5"
+        android:pathData="M44,28 C44,22 64,22 64,28 L64,46 C64,52 44,52 44,46 Z" />
+
+    <!-- Wave lines representing spoken stories -->
+    <path
+        android:strokeColor="#00F0FF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M24,42 L20,42" />
+    <path
+        android:strokeColor="#00F0FF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M84,42 L88,42" />
+    <path
+        android:strokeColor="#FF2A85"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M16,42 C16,32 22,22 30,16" />
+    <path
+        android:strokeColor="#FF2A85"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M92,42 C92,32 86,22 78,16" />
+        
+</vector>
